@@ -1,0 +1,51 @@
+{
+  "name": "documently/documently-bundle",
+  "description": "Symfony bundle for documently.io integration",
+  "type": "symfony-bundle",
+  "keywords": [
+    "documents",
+    "documentation",
+    "articles",
+    "seo",
+    "content-management"
+  ],
+  "require": {
+    "php": "^8.0",
+    "ext-json": "*",
+    "doctrine/orm": "^2.0|^3.0",
+    "guzzlehttp/guzzle": "^7.10",
+    "symfony/config": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/console": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/dependency-injection": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/filesystem": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/framework-bundle": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/http-client": "^7.4",
+    "symfony/http-kernel": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/string": "^7.4",
+    "symfony/twig-bridge": "^4.0|^5.0|^6.0|^7.0",
+    "twig/markdown-extra": "^3.24",
+    "twig/extra-bundle": "^3.24",
+    "twig/string-extra": "^3.24"
+  },
+  "require-dev": {
+    "symfony/phpunit-bridge": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/process": "^4.0|^5.0|^6.0|^7.0",
+    "symfony/yaml": "^4.0|^5.0|^6.0|^7.0"
+  },
+  "config": {
+    "preferred-install": {
+      "*": "dist"
+    },
+    "sort-packages": true
+  },
+  "autoload": {
+    "psr-4": {
+      "Documently\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Documently\\Tests\\": "tests/"
+    }
+  }
+}

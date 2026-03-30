@@ -1,0 +1,21 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    Documently\:
+        resource: '../../../src/*'
+        exclude:
+            - '../../../src/Action/'
+            - '../../../src/DependencyInjection/'
+            - '../../../src/Twig/'
+            - '../../../src/DocumentlyBundle.php'
+
+    Documently\Action\:
+        resource: '../../Action'
+        tags: [ 'controller.service_arguments' ]
+
+    Documently\Service\DocumentlyFetcher:
+        autowire: false
+        arguments:
+            - '@?'
